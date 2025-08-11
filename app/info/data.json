@@ -1,0 +1,25 @@
+{
+    "skills": {
+        "python": {
+            "image": "/skills/python.png"
+        },
+        "Python1": {
+            "image": "/skills/python.png"
+        },
+        "Python2": {
+            "image": "/skills/python.png"
+        },
+        "Python3": {
+            "image": "/skills/python.png"
+        },
+        "Python4": {
+            "image": "/skills/python.png"
+        },
+        "Python5": {
+            "image": "/skills/python.png"
+        },
+        "Python6": {
+            "image": "/skills/python.png"
+        }
+    }
+}
