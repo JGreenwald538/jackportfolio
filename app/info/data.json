@@ -1,25 +1,39 @@
 {
     "skills": {
         "python": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is the first programming language that I learned. I started learning it during my freshman year of high school and I was so excited to be able to create rather just be able to use. Up until that point, I had only experienced technology. I saw or played someone else's creation. I never created anything myself. And with Python I could. I created a text game and it was very simple and the code was poorly written but it was mine. It had my bugs and I could take feedback and make the game better myself. It was a really rewarding experience and the first step on my developer path."
         },
         "Python1": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
         },
         "Python2": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
         },
         "Python3": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
         },
         "Python4": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
         },
         "Python5": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
         },
         "Python6": {
-            "image": "/skills/python.png"
+            "image": "/skills/python.png",
+            "description": "Python is a programming language that lets you work quickly and integrate systems more effectively."
+        }
+    },
+    "projects": {
+        "chess": {
+            "image": "/projects/chess.png",
+            "description": "A classic game of chess implemented in Python.",
+            "skills": ["Python"]
         }
     }
 }

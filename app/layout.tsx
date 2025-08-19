@@ -25,20 +25,20 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
-  children,
+	children,
 }: Readonly<{
-  children: React.ReactNode;
+	children: React.ReactNode;
 }>) {
-  return (
+	return (
 		<html lang="en" className="bg-indigo-950">
 			<body
-				className={`${libertinusMono.variable} antialiased flex flex-row text-white bg-indigo-950`}
+				className={`${libertinusMono.variable} antialiased flex md:flex-row flex-col text-white bg-indigo-950 min-h-screen overflow-x-hidden`}
 			>
 				<Sidebar />
 				<main
-					className={`${libertinusMono.variable} text-white bg-indigo-950 w-full px-10 py-4 font-mono`}
+					className={`${libertinusMono.variable} text-white bg-indigo-950 px-10 py-4 font-mono flex-1 min-w-0 overflow-x-hidden`}
 				>
-					{children}
+					<div className="max-w-full">{children}</div>
 				</main>
 			</body>
 		</html>
